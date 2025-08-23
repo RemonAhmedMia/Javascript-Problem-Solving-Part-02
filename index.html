@@ -6,7 +6,20 @@
     <title>Javascript-Problem-Solving-Part-02</title>
 </head>
 <body>
-    <h1>Problem Solving _01</h1>
+    <h1>Event Bubbling</h1>
+
+    <!-- Event Bubbling কি?
+যখন তুমি কোনো element-এ event (যেমন click) করো, তখন সেই event প্রথমে সবচেয়ে ভেতরের element-এ কাজ করে, তারপর ধীরে ধীরে বাইরের element গুলোতে চলে যায়।
+এটাকে বলে বাবলিং (bubble up), মানে ভেতর থেকে বাইরের দিকে উঠতে থাকে। -->
+
+<div id="parent" style="padding:30px; background:lightblue;">
+  Parent
+  <div id="child" style="padding:30px; background:lightgreen;">
+    Child
+    <button id="btn">Click Me</button>
+  </div>
+</div>
+
      
     <script src="script.js"></script>
 </body>
